@@ -5,20 +5,28 @@
   "main": "./src/server.ts",
   "type": "module",
   "scripts": {
-    "start": "bun src/server.ts",
-    "dev": "bun --watch src/server.ts",
-    "build": "bun build --compile --outfile=wallet-generator ./src/server.ts"
+    "start": "node init && bun src/server.ts",
+    "dev": "node init && bun --watch src/server.ts",
+    "build": "node init && bun build --compile --outfile=wallet-generator ./src/server.ts"
   },
   "dependencies": {
-    "tweetnacl": "^1.0.3",
-    "bip39": "^3.1.0"
+    "bip39": "^3.1.0",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
+    "tweetnacl": "^1.0.3"
   },
   "devDependencies": {
     "@types/bun": "^1.2.16",
     "@types/node": "^20.10.0",
     "typescript": "^5.3.3"
   },
-  "keywords": ["wallet", "crypto", "ed25519", "bip39", "typescript"],
+  "keywords": [
+    "wallet",
+    "crypto",
+    "ed25519",
+    "bip39",
+    "typescript"
+  ],
   "author": "octra labs",
   "license": "MIT"
 }
